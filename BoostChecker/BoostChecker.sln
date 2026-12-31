@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.38010.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "BoostChecker", "BoostChecker.vcxproj", "{4F487389-E7E9-487A-B016-A85039EC08CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F487389-E7E9-487A-B016-A85039EC08CB}.Debug|x64.ActiveCfg = Debug|x64
+		{4F487389-E7E9-487A-B016-A85039EC08CB}.Debug|x64.Build.0 = Debug|x64
+		{4F487389-E7E9-487A-B016-A85039EC08CB}.Debug|x86.ActiveCfg = Debug|Win32
+		{4F487389-E7E9-487A-B016-A85039EC08CB}.Debug|x86.Build.0 = Debug|Win32
+		{4F487389-E7E9-487A-B016-A85039EC08CB}.Release|x64.ActiveCfg = Release|x64
+		{4F487389-E7E9-487A-B016-A85039EC08CB}.Release|x64.Build.0 = Release|x64
+		{4F487389-E7E9-487A-B016-A85039EC08CB}.Release|x86.ActiveCfg = Release|Win32
+		{4F487389-E7E9-487A-B016-A85039EC08CB}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {28CF6A56-0FFC-4A9D-8FF4-310B0A8B4717}
+	EndGlobalSection
+EndGlobal

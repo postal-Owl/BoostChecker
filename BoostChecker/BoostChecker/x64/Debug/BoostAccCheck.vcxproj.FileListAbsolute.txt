@@ -1,0 +1,6 @@
+C:\Users\odoki\source\repos\BoostAccCheck\BoostChecker\x64\Debug\BoostAccCheck.vcxproj.AssemblyReference.cache
+C:\Users\odoki\source\repos\BoostAccCheck\BoostChecker\x64\Debug\BoostAccCheck.MyForm.resources
+C:\Users\odoki\source\repos\BoostAccCheck\BoostChecker\x64\Debug\BoostAccCheck.vcxproj.GenerateResource.cache
+C:\Users\odoki\source\repos\BoostChecker\BoostChecker\x64\Debug\BoostAccCheck.vcxproj.AssemblyReference.cache
+C:\Users\odoki\source\repos\BoostChecker\BoostChecker\x64\Debug\BoostAccCheck.MyForm.resources
+C:\Users\odoki\source\repos\BoostChecker\BoostChecker\x64\Debug\BoostAccCheck.vcxproj.GenerateResource.cache
